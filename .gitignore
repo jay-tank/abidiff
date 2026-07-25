@@ -1,0 +1,14 @@
+# Local-only metadata — never pushed
+DETAILS.md
+
+# Node
+node_modules/
+npm-debug.log*
+*.tgz
+.npmrc
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/

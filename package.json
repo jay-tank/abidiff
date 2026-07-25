@@ -1,0 +1,41 @@
+{
+  "name": "abidiff",
+  "version": "0.1.0",
+  "description": "Diff two contract ABIs and get the breaking changes + a semver bump — like semver, but for your smart contract's interface.",
+  "type": "module",
+  "bin": {
+    "abidiff": "src/cli.js"
+  },
+  "exports": "./src/core.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ethereum",
+    "abi",
+    "smart-contracts",
+    "solidity",
+    "web3",
+    "breaking-changes",
+    "semver",
+    "cli"
+  ],
+  "author": "Jay Tank <tankjai24@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jay-tank/abidiff.git"
+  },
+  "homepage": "https://github.com/jay-tank/abidiff#readme",
+  "bugs": {
+    "url": "https://github.com/jay-tank/abidiff/issues"
+  }
+}
