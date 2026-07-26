@@ -1,0 +1,7 @@
+[
+  {"type":"function","name":"transfer","inputs":[{"name":"to","type":"address"},{"name":"amt","type":"uint256"}],"outputs":[{"type":"bool"}],"stateMutability":"nonpayable"},
+  {"type":"function","name":"balanceOf","inputs":[{"name":"o","type":"address"}],"outputs":[{"type":"uint256"}],"stateMutability":"view"},
+  {"type":"function","name":"deposit","inputs":[],"outputs":[],"stateMutability":"payable"},
+  {"type":"event","name":"Transfer","inputs":[{"name":"from","type":"address","indexed":true},{"name":"to","type":"address","indexed":true},{"name":"val","type":"uint256","indexed":false}]},
+  {"type":"error","name":"Unauthorized","inputs":[]}
+]
